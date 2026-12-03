@@ -36,6 +36,7 @@ features:
   - rechargeable
   - video-peephole
   - auto
+  - motion
 temp:
   min: -20
   max: 60
