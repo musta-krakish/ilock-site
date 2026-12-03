@@ -13,7 +13,7 @@ installment:
 image: ../../assets/images/locks/m20/image.png
 order: 5
 featured: true
-giftInstallation: false
+giftInstallation: true
 construction: none
 material: aluminum
 access:
