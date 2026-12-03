@@ -12,7 +12,7 @@ installment:
 image: ../../assets/images/locks/lockin-smart-lock-x9-pro/image.png
 order: 6
 featured: true
-giftInstallation: false
+giftInstallation: true
 construction: lever
 material: aluminum
 access:
