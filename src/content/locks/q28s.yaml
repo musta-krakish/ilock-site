@@ -23,6 +23,7 @@ access:
   - card
   - key
   - app
+  - palm
 limits:
   fingerprint: 100
   pin: 100
