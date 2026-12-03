@@ -12,7 +12,7 @@ installment:
 image: ../../assets/images/locks/s940-max/image.png
 order: 6
 featured: true
-giftInstallation: false
+giftInstallation: true
 construction: none
 material: aluminum
 access:
