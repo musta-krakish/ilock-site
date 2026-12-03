@@ -12,7 +12,7 @@ installment:
 image: ../../assets/images/locks/s90/image.png
 order: 2
 featured: true
-giftInstallation: false
+giftInstallation: true
 construction: none
 material: aluminum
 access:
