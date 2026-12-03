@@ -85,7 +85,7 @@ const locks = defineCollection({
 			/** Ordering within a brand group; lower is shown first. */
 			order: z.number(),
 			featured: z.boolean().default(false),
-			/** Shows the «Установка в подарок» badge on the card and product page. */
+			/** Shows the «Все включено» badge on the card and product page. */
 			giftInstallation: z.boolean().default(false),
 			material,
 			/** Lever handle or not; drives the «С ручкой / Без ручки» catalogue tags. */

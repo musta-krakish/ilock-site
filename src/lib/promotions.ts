@@ -13,21 +13,21 @@ export const promotionCopy: Record<
 	{ giftInstallation: string; eyebrow: string; title: string; accent: string; text: string }
 > = {
 	ru: {
-		giftInstallation: 'Установка в подарок',
+		giftInstallation: 'Все включено',
 		eyebrow: 'Акция',
 		title: 'Все',
 		accent: 'включено',
 		text: 'Выберите умный замок по акции — профессиональная установка в подарок.',
 	},
 	kk: {
-		giftInstallation: 'Орнату сыйлыққа',
+		giftInstallation: 'Барлығы қосылған',
 		eyebrow: 'Акция',
 		title: 'Бәрі',
 		accent: 'қамтылған',
 		text: 'Акциядағы ақылды құлыпты таңдаңыз — кәсіби орнату сыйлыққа.',
 	},
 	en: {
-		giftInstallation: 'Installation included',
+		giftInstallation: 'All-inclusive',
 		eyebrow: 'Offer',
 		title: 'All',
 		accent: 'inclusive',

@@ -84,10 +84,7 @@ export function catalogTagGroups(dict: Pick<Dictionaries, 'budgets' | 'tags'>): 
 			id: 'offer',
 			match: 'all',
 			label: { ru: 'Выгода', kk: 'Пайда', en: 'Offer' },
-			tags: [
-				...manual('offer'),
-				{ id: 'offer-free-install', label: { ru: 'Бесплатная установка', kk: 'Тегін орнату', en: 'Free installation' } },
-			],
+			tags: manual('offer'),
 		},
 	];
 }
@@ -100,7 +97,7 @@ export const catalogTagCopy: Record<Lang, { title: string; reset: string; info: 
 
 type TagSource = Pick<
 	LocalizedLock,
-	'kind' | 'price' | 'construction' | 'access' | 'features' | 'giftInstallation' | 'tags'
+	'kind' | 'price' | 'construction' | 'access' | 'features' | 'tags'
 >;
 
 /** The tag ids a lock satisfies; stamped on its catalogue card. */
@@ -130,7 +127,6 @@ export function lockTagValues(lock: TagSource, dict: Pick<Dictionaries, 'budgets
 	if (has(lock.features, 'video-peephole', 'dual-camera', 'triple-camera')) values.push('function-camera');
 	if (has(lock.features, 'pir', 'motion')) values.push('function-motion');
 
-	if (lock.giftInstallation) values.push('offer-free-install');
 	values.push(...lock.tags.map((tag) => MANUAL + tag));
 
 	return values;

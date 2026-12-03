@@ -5,15 +5,18 @@ import { getLocalePath, type Lang, type LocalizedLock, ui } from '../i18n';
 import { lockTagValues } from '../lib/catalog-tags';
 import { getDictionaries } from '../lib/dictionaries';
 import { lockFilterValues } from '../lib/lock-filters';
+import { kaspiMonthly, kaspiMonths } from '../lib/installment';
 import { hasGiftInstallation, promotionCopy } from '../lib/promotions';
 
 interface Props {
 	lock: LocalizedLock;
 	lang?: Lang;
 	eager?: boolean;
+	/** Show the Kaspi monthly payment under the price (home page). */
+	showInstallment?: boolean;
 }
 
-const { lock, lang = 'ru', eager = false } = Astro.props;
+const { lock, lang = 'ru', eager = false, showInstallment = false } = Astro.props;
 const t = ui[lang];
 const homePath = getLocalePath(lang);
 const promo = promotionCopy[lang];
@@ -109,8 +112,16 @@ const hasDearerColor = lock.colorPrices.some((p) => p.price > lock.price && lock
 					{formatPrice(lock.price, lock.priceTo)}
 				</p>
 				{
+					showInstallment && lock.installment.kaspi && lock.kind !== 'accessory' && (
+						<p class="mt-2 inline-flex items-center gap-1.5 rounded-lg bg-[#F14635] px-2 py-1 text-[11px] font-semibold leading-none text-white">
+							<span class="rounded bg-white px-1 py-0.5 text-[10px] font-extrabold text-[#F14635]">Kaspi</span>
+							{t.product.kaspiTerm(formatPrice(kaspiMonthly(lock)), kaspiMonths(lock))}
+						</p>
+					)
+				}
+				{
 					lock.kind === 'lock' && lock.installment.longTerm && (
-						<span class="mt-2 inline-flex items-center gap-1.5 rounded-full border border-accent-color/30 bg-accent-color/10 px-2.5 py-1 text-[10px] font-semibold text-accent-color">
+						<span class="mt-2 flex w-fit items-center gap-1.5 rounded-full border border-accent-color/30 bg-accent-color/10 px-2.5 py-1 text-[10px] font-semibold text-accent-color">
 							<span aria-hidden="true">₸</span>
 							{t.product.installment24}
 						</span>

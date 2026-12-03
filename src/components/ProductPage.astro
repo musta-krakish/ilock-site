@@ -15,6 +15,7 @@ import {
 	ui,
 } from '../i18n';
 import { getDictionaries } from '../lib/dictionaries';
+import { kaspiMonthly, kaspiMonths } from '../lib/installment';
 import { hasGiftInstallation, promotionCopy } from '../lib/promotions';
 import { parseVideoList } from '../lib/youtube';
 
@@ -45,12 +46,8 @@ const related = [
 	...all.filter((l) => l.kind === lock.kind && l.brand !== lock.brand),
 ].slice(0, 3);
 
-const kaspiMonths = lock.installment.months || 12;
-// The editor's fixed payment belongs to the base price; other prices (dearer colours) fall back to price ÷ term.
-const monthlyFor = (price: number) =>
-	price === lock.price && lock.installment.monthly
-		? lock.installment.monthly
-		: Math.round(price / kaspiMonths / 100) * 100;
+const kaspiTermMonths = kaspiMonths(lock);
+const monthlyFor = (price: number) => kaspiMonthly(lock, price);
 
 const productName = t.product.h1(brandName, lock.title, lock.kind);
 const videos = parseVideoList(lock.videos, productName);
@@ -78,7 +75,7 @@ const colorImages = hasColorPicker
 const orderHref = (colorName?: string) =>
 	whatsappLink(t.product.orderMsg(colorName ? `${lock.title} (${colorName})` : lock.title, lock.kind));
 const kaspiText = (price: number) =>
-	`${t.product.kaspiWord} · ${t.product.kaspiTerm(formatPrice(monthlyFor(price)), kaspiMonths)}`;
+	`${t.product.kaspiWord} · ${t.product.kaspiTerm(formatPrice(monthlyFor(price)), kaspiTermMonths)}`;
 
 const accessValue = lock.access
 	.map((a) => {

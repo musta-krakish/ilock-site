@@ -174,7 +174,7 @@ const drawCover = () => {
 		size: 9,
 		color: colors.soft,
 	});
-	text('ilock.kz · +7 777 300 05 58 · +7 705 833 83 33', M, H - 52, {
+	text('ilock.kz · +7 777 300 05 58', M, H - 52, {
 		font: 'NotoBold',
 		size: 11,
 		color: colors.text,

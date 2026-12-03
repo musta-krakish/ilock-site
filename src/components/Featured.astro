@@ -100,7 +100,7 @@ const mobileAllText: Record<Lang, string> = {
 			{
 				picks.map((lock, i) => (
 					<div class:list={[promotionLayout === 'slider' && 'w-[min(85vw,22rem)] shrink-0 sm:w-[20rem]']}>
-						<LockCard lock={lock} lang={lang} eager={i < 3} />
+						<LockCard lock={lock} lang={lang} eager={i < 3} showInstallment />
 					</div>
 				))
 			}

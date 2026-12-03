@@ -393,8 +393,8 @@ const lockSchema = {
 	}),
 	featured: fields.checkbox({ label: 'Показывать как популярный', defaultValue: false }),
 	giftInstallation: fields.checkbox({
-		label: 'Установка в подарок',
-		description: 'Показывает плашку «Установка в подарок» на карточке и странице товара. Для аксессуаров не отображается.',
+		label: 'Плашка «Все включено»',
+		description: 'Показывает плашку «Все включено» на карточке и странице товара. Для аксессуаров не отображается.',
 		defaultValue: false,
 	}),
 	construction: fields.select({
