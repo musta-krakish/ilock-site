@@ -12,7 +12,7 @@ installment:
 image: ../../assets/images/locks/v6j/image.png
 order: 7
 featured: true
-giftInstallation: false
+giftInstallation: true
 construction: none
 material: aluminum
 access:
