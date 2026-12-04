@@ -12,7 +12,7 @@ installment:
 image: ../../assets/images/locks/h7-pro/image.png
 order: 7
 featured: false
-giftInstallation: false
+giftInstallation: true
 construction: lever
 material: aluminum
 access:
