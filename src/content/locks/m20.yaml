@@ -3,10 +3,10 @@ brand: ilock
 kind: lock
 kazakhBrand: true
 comingSoon: false
-price: 188000
+price: 200000
 oldPrice: 0
 installment:
-  monthly: 15700
+  monthly: 16700
   months: 12
   kaspi: true
   longTerm: false
