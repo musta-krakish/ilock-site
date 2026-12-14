@@ -8,7 +8,7 @@ installment:
   monthly: 11250
   months: 12
   kaspi: true
-  longTerm: true
+  longTerm: false
 image: ../../assets/images/locks/max-3/image.png
 order: 3
 featured: true
