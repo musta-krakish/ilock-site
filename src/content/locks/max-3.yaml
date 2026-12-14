@@ -1,0 +1,131 @@
+title: Max-3
+brand: smartlock
+kind: lock
+kazakhBrand: false
+comingSoon: false
+price: 135000
+installment:
+  monthly: 11250
+  months: 12
+  kaspi: true
+  longTerm: true
+image: ../../assets/images/locks/max-3/image.png
+order: 3
+featured: true
+giftInstallation: true
+construction: lever
+material: aluminum
+access:
+  - app
+  - fingerprint
+  - pin
+  - card
+  - key
+limits:
+  fingerprint: 200
+  pin: 150
+  key: 2
+features:
+  - auto-lock
+temp:
+  min: -20
+  max: 60
+power: aa4
+battery: '10'
+app: TTLOCK
+compatibility: {}
+included: {}
+warranty: 1
+origin: {}
+interface: []
+colors: []
+tags:
+  - turnkey
+colorPrices: []
+videos: []
+reviews: []
+variants: []
+ru:
+  description: >-
+    Врезной умный замок с открытием по отпечатку, коду, карте, смартфону и
+    ключу. До 200 отпечатков, временные коды для гостей, журнал входов и
+    удалённое открытие через приложение TTLock.
+  seoTitle: MAX-3 — купить умный замок iLock в Казахстане | iLOCK
+  seoDescription: >-
+    Электронный биометрический замок Max-3 — пять способов открыть дверь и
+    полный контроль со смартфона
+  body: >-
+    Электронный биометрический замок Max-3 — врезной умный замок для квартиры,
+    дома, офиса и посуточной аренды, который открывается пятью способами:
+    отпечатком пальца (до 200 отпечатков), кодом на сенсорной клавиатуре с
+    подсветкой (до 150 кодов), бесконтактной картой (до 200 карт), со смартфона
+    через приложение TTLock или радиобрелоком, а механический ключ и мастер-ключ
+    остаются резервным вариантом на случай разряда батареек, которые к тому же
+    можно аварийно подпитать через power bank по micro USB. Через приложение
+    можно открыть дверь удалённо, выдать гостю или клинингу временный код с
+    ограниченным сроком действия, посмотреть журнал входов и добавлять или
+    удалять коды и карты без перепрошивки замка, а уведомление предупредит о
+    низком заряде. За безопасность отвечают класс защиты 4, три прямоугольных
+    ригеля с четырьмя точками и пятью направлениями запирания, автоматическое
+    запирание при закрытии двери, блокировка после пяти неудачных попыток со
+    звуковым сигналом и уведомлением в приложение, дополнительное запирание
+    изнутри и возможность самостоятельной перекодировки. Корпус алюминиевый,
+    чёрного цвета, рабочий диапазон от −20 до +60 °C; в комплекте — корпус
+    замка, две нажимные ручки, два ключа, два мастер-ключа, крепёж, монтажный
+    шаблон и инструкция.
+kk:
+  description: >-
+    Саусақ ізі, код, карта, смартфон және кілт арқылы ашылатын кіріктірме ақылды
+    құлып. 200-ге дейін саусақ ізі, қонақтарға арналған уақытша кодтар, кіру
+    журналы және TTLock қосымшасы арқылы қашықтан ашу.
+  seoTitle: MAX-3 — Қазақстанда iLock ақылды құлпын сатып алу | iLOCK
+  seoDescription: >-
+    Max-3 электронды биометриялық құлпы — есікті ашудың бес тәсілі және
+    смартфоннан толық бақылау
+  body: >-
+    Max-3 электронды биометриялық құлпы — пәтерге, үйге, кеңсеге және тәулікке
+    жалға беруге арналған кіріктірме ақылды құлып, ол бес тәсілмен ашылады:
+    саусақ ізімен (200-ге дейін із), жарықтандырылған сенсорлық пернетақтадағы
+    кодпен (150-ге дейін код), контактісіз картамен (200-ге дейін карта), TTLock
+    қосымшасы арқылы смартфоннан немесе радиобрелокпен, ал механикалық кілт пен
+    мастер-кілт батарея отырып қалған жағдайға резервтік нұсқа болып қала береді
+    — оның үстіне құлыпты micro USB арқылы power bank-пен уақытша қоректендіруге
+    болады. Қосымша арқылы есікті қашықтан ашуға, қонаққа немесе клинингке
+    қолданылу мерзімі шектеулі уақытша код беруге, кіру журналын қарауға және
+    құлыпты қайта бағдарламаламай-ақ кодтар мен карталарды қосуға не жоюға
+    болады, ал хабарлама зарядтың азайғанын ескертеді. Қауіпсіздікті 4-қорғаныс
+    класы, төрт бекіту нүктесі мен бес бекіту бағыты бар үш тікбұрышты ригель,
+    есік жабылғанда автоматты түрде бекітілу, бес рет сәтсіз әрекеттен кейін
+    дыбыстық сигналмен және қосымшаға хабарламамен бұғатталу, іштен қосымша
+    бекіту және кодты өз бетінше ауыстыру мүмкіндігі қамтамасыз етеді. Корпусы
+    алюминийден жасалған, түсі қара, жұмыс температурасы −20-дан +60 °C-қа
+    дейін; жинақта — құлып корпусы, екі басқышты тұтқа, екі кілт, екі
+    мастер-кілт, бекіту жинағы, монтаждау шаблоны және нұсқаулық.
+en:
+  description: >-
+    A mortise smart lock that opens with a fingerprint, code, card, smartphone
+    or key. Up to 200 fingerprints, temporary guest codes, an access log and
+    remote unlocking via the TTLock app.
+  seoTitle: MAX-3 — buy an iLock smart lock in Kazakhstan | iLOCK
+  seoDescription: >-
+    Max-3 electronic biometric lock — five ways to open your door and full
+    control from your smartphone
+  body: >-
+    The Max-3 electronic biometric lock is a mortise smart lock for apartments,
+    houses, offices and short-term rentals that opens in five different ways: by
+    fingerprint (up to 200 fingerprints), by code on a backlit touch keypad (up
+    to 150 codes), by contactless card (up to 200 cards), from a smartphone via
+    the TTLock app or with a remote fob — while the mechanical key and master
+    key remain a backup option if the batteries run flat, and the lock can also
+    be powered temporarily from a power bank over micro USB. Through the app you
+    can unlock the door remotely, issue a guest or cleaner a temporary code with
+    a limited validity period, review the access log, and add or remove codes
+    and cards without reprogramming the lock, with a notification warning you
+    when the battery runs low. Security is handled by protection class 4, three
+    rectangular bolts with four locking points and five locking directions,
+    automatic locking when the door closes, lockout after five failed attempts
+    with an audible alarm and an app notification, additional locking from the
+    inside, and the option to re-code the lock yourself. The body is aluminium
+    in black, the operating range is −20 to +60 °C, and the box includes the
+    lock body, two lever handles, two keys, two master keys, mounting hardware,
+    an installation template and a manual.
