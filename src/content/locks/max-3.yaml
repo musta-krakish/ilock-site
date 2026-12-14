@@ -27,6 +27,9 @@ limits:
   key: 2
 features:
   - auto-lock
+  - low-battery
+  - tamper-alarm
+  - emergency-charge
 temp:
   min: -20
   max: 60
