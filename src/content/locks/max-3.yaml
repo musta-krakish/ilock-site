@@ -30,6 +30,7 @@ features:
   - low-battery
   - tamper-alarm
   - emergency-charge
+  - podklyuchenie-cherez-shlyuz-gateway
 temp:
   min: -20
   max: 60
